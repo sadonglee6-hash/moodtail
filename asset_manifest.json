@@ -1,0 +1,1478 @@
+[
+  {
+    "id": "rocks",
+    "name": "古典杯",
+    "category": "glass",
+    "path": "assets/glass/rocks.png",
+    "source": "source_sheets/01_glassware.png",
+    "sourceRect": [
+      0,
+      0,
+      384,
+      512
+    ],
+    "width": 280,
+    "height": 333,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "glass/rocks"
+  },
+  {
+    "id": "highball",
+    "name": "高球杯",
+    "category": "glass",
+    "path": "assets/glass/highball.png",
+    "source": "source_sheets/01_glassware.png",
+    "sourceRect": [
+      384,
+      0,
+      768,
+      512
+    ],
+    "width": 179,
+    "height": 444,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "glass/highball"
+  },
+  {
+    "id": "collins",
+    "name": "柯林斯杯",
+    "category": "glass",
+    "path": "assets/glass/collins.png",
+    "source": "source_sheets/01_glassware.png",
+    "sourceRect": [
+      768,
+      0,
+      1152,
+      512
+    ],
+    "width": 174,
+    "height": 456,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "glass/collins"
+  },
+  {
+    "id": "martini",
+    "name": "马天尼杯",
+    "category": "glass",
+    "path": "assets/glass/martini.png",
+    "source": "source_sheets/01_glassware.png",
+    "sourceRect": [
+      1152,
+      0,
+      1536,
+      512
+    ],
+    "width": 302,
+    "height": 454,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "glass/martini"
+  },
+  {
+    "id": "margarita",
+    "name": "玛格丽特杯",
+    "category": "glass",
+    "path": "assets/glass/margarita.png",
+    "source": "source_sheets/01_glassware.png",
+    "sourceRect": [
+      0,
+      512,
+      384,
+      1024
+    ],
+    "width": 341,
+    "height": 465,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "glass/margarita"
+  },
+  {
+    "id": "coupe",
+    "name": "碟形香槟杯",
+    "category": "glass",
+    "path": "assets/glass/coupe.png",
+    "source": "source_sheets/01_glassware.png",
+    "sourceRect": [
+      384,
+      512,
+      768,
+      1024
+    ],
+    "width": 313,
+    "height": 437,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "glass/coupe"
+  },
+  {
+    "id": "tulip",
+    "name": "郁金香杯",
+    "category": "glass",
+    "path": "assets/glass/tulip.png",
+    "source": "source_sheets/01_glassware.png",
+    "sourceRect": [
+      768,
+      512,
+      1152,
+      1024
+    ],
+    "width": 238,
+    "height": 472,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "glass/tulip"
+  },
+  {
+    "id": "hurricane",
+    "name": "飓风杯",
+    "category": "glass",
+    "path": "assets/glass/hurricane.png",
+    "source": "source_sheets/01_glassware.png",
+    "sourceRect": [
+      1152,
+      512,
+      1536,
+      1024
+    ],
+    "width": 227,
+    "height": 493,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "glass/hurricane"
+  },
+  {
+    "id": "clear",
+    "name": "清透",
+    "category": "liquid_reference",
+    "path": "assets/liquid_reference/clear.jpg",
+    "source": "source_sheets/02_liquid.png",
+    "sourceRect": [
+      0,
+      0,
+      362,
+      362
+    ],
+    "width": 362,
+    "height": 362,
+    "usage": "material_reference_only",
+    "alpha": false,
+    "key": "liquid_reference/clear"
+  },
+  {
+    "id": "amber",
+    "name": "琥珀酒液",
+    "category": "liquid_reference",
+    "path": "assets/liquid_reference/amber.jpg",
+    "source": "source_sheets/02_liquid.png",
+    "sourceRect": [
+      362,
+      0,
+      724,
+      362
+    ],
+    "width": 362,
+    "height": 362,
+    "usage": "material_reference_only",
+    "alpha": false,
+    "key": "liquid_reference/amber"
+  },
+  {
+    "id": "fruit_juice",
+    "name": "果汁",
+    "category": "liquid_reference",
+    "path": "assets/liquid_reference/fruit_juice.jpg",
+    "source": "source_sheets/02_liquid.png",
+    "sourceRect": [
+      724,
+      0,
+      1086,
+      362
+    ],
+    "width": 362,
+    "height": 362,
+    "usage": "material_reference_only",
+    "alpha": false,
+    "key": "liquid_reference/fruit_juice"
+  },
+  {
+    "id": "cream",
+    "name": "乳白",
+    "category": "liquid_reference",
+    "path": "assets/liquid_reference/cream.jpg",
+    "source": "source_sheets/02_liquid.png",
+    "sourceRect": [
+      1086,
+      0,
+      1448,
+      362
+    ],
+    "width": 362,
+    "height": 362,
+    "usage": "material_reference_only",
+    "alpha": false,
+    "key": "liquid_reference/cream"
+  },
+  {
+    "id": "pink_lilac",
+    "name": "双色渐变",
+    "category": "liquid_reference",
+    "path": "assets/liquid_reference/pink_lilac.jpg",
+    "source": "source_sheets/02_liquid.png",
+    "sourceRect": [
+      0,
+      362,
+      362,
+      724
+    ],
+    "width": 362,
+    "height": 362,
+    "usage": "material_reference_only",
+    "alpha": false,
+    "key": "liquid_reference/pink_lilac"
+  },
+  {
+    "id": "sunset",
+    "name": "三色渐变",
+    "category": "liquid_reference",
+    "path": "assets/liquid_reference/sunset.jpg",
+    "source": "source_sheets/02_liquid.png",
+    "sourceRect": [
+      362,
+      362,
+      724,
+      724
+    ],
+    "width": 362,
+    "height": 362,
+    "usage": "material_reference_only",
+    "alpha": false,
+    "key": "liquid_reference/sunset"
+  },
+  {
+    "id": "tricolor",
+    "name": "三色分层",
+    "category": "liquid_reference",
+    "path": "assets/liquid_reference/tricolor.jpg",
+    "source": "source_sheets/02_liquid.png",
+    "sourceRect": [
+      724,
+      362,
+      1086,
+      724
+    ],
+    "width": 362,
+    "height": 362,
+    "usage": "material_reference_only",
+    "alpha": false,
+    "key": "liquid_reference/tricolor"
+  },
+  {
+    "id": "rainbow",
+    "name": "彩虹分层",
+    "category": "liquid_reference",
+    "path": "assets/liquid_reference/rainbow.jpg",
+    "source": "source_sheets/02_liquid.png",
+    "sourceRect": [
+      1086,
+      362,
+      1448,
+      724
+    ],
+    "width": 362,
+    "height": 362,
+    "usage": "material_reference_only",
+    "alpha": false,
+    "key": "liquid_reference/rainbow"
+  },
+  {
+    "id": "pearlescent",
+    "name": "珠光",
+    "category": "liquid_reference",
+    "path": "assets/liquid_reference/pearlescent.jpg",
+    "source": "source_sheets/02_liquid.png",
+    "sourceRect": [
+      0,
+      724,
+      362,
+      1086
+    ],
+    "width": 362,
+    "height": 362,
+    "usage": "material_reference_only",
+    "alpha": false,
+    "key": "liquid_reference/pearlescent"
+  },
+  {
+    "id": "slush",
+    "name": "冰沙",
+    "category": "liquid_reference",
+    "path": "assets/liquid_reference/slush.jpg",
+    "source": "source_sheets/02_liquid.png",
+    "sourceRect": [
+      362,
+      724,
+      724,
+      1086
+    ],
+    "width": 362,
+    "height": 362,
+    "usage": "material_reference_only",
+    "alpha": false,
+    "key": "liquid_reference/slush"
+  },
+  {
+    "id": "sparkling",
+    "name": "气泡",
+    "category": "liquid_reference",
+    "path": "assets/liquid_reference/sparkling.jpg",
+    "source": "source_sheets/02_liquid.png",
+    "sourceRect": [
+      724,
+      724,
+      1086,
+      1086
+    ],
+    "width": 362,
+    "height": 362,
+    "usage": "material_reference_only",
+    "alpha": false,
+    "key": "liquid_reference/sparkling"
+  },
+  {
+    "id": "tea",
+    "name": "茶汤",
+    "category": "liquid_reference",
+    "path": "assets/liquid_reference/tea.jpg",
+    "source": "source_sheets/02_liquid.png",
+    "sourceRect": [
+      1086,
+      724,
+      1448,
+      1086
+    ],
+    "width": 362,
+    "height": 362,
+    "usage": "material_reference_only",
+    "alpha": false,
+    "key": "liquid_reference/tea"
+  },
+  {
+    "id": "ramos",
+    "name": "拉莫斯高泡沫",
+    "category": "foam",
+    "path": "assets/foam/ramos.png",
+    "source": "source_sheets/03_foam_ice.png",
+    "sourceRect": [
+      0,
+      0,
+      362,
+      362
+    ],
+    "width": 340,
+    "height": 292,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "foam/ramos"
+  },
+  {
+    "id": "sour",
+    "name": "酸酒薄泡沫",
+    "category": "foam",
+    "path": "assets/foam/sour.png",
+    "source": "source_sheets/03_foam_ice.png",
+    "sourceRect": [
+      362,
+      0,
+      724,
+      362
+    ],
+    "width": 344,
+    "height": 151,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "foam/sour"
+  },
+  {
+    "id": "milk",
+    "name": "绵密奶盖",
+    "category": "foam",
+    "path": "assets/foam/milk.png",
+    "source": "source_sheets/03_foam_ice.png",
+    "sourceRect": [
+      724,
+      0,
+      1086,
+      362
+    ],
+    "width": 361,
+    "height": 219,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "foam/milk"
+  },
+  {
+    "id": "pink",
+    "name": "粉色泡沫",
+    "category": "foam",
+    "path": "assets/foam/pink.png",
+    "source": "source_sheets/03_foam_ice.png",
+    "sourceRect": [
+      1086,
+      0,
+      1448,
+      362
+    ],
+    "width": 353,
+    "height": 181,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "foam/pink"
+  },
+  {
+    "id": "bubbly",
+    "name": "气泡沫",
+    "category": "foam",
+    "path": "assets/foam/bubbly.png",
+    "source": "source_sheets/03_foam_ice.png",
+    "sourceRect": [
+      1448,
+      0,
+      1810,
+      362
+    ],
+    "width": 342,
+    "height": 151,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "foam/bubbly"
+  },
+  {
+    "id": "cube",
+    "name": "透明方冰",
+    "category": "ice",
+    "path": "assets/ice/cube.png",
+    "source": "source_sheets/03_foam_ice.png",
+    "sourceRect": [
+      0,
+      362,
+      362,
+      724
+    ],
+    "width": 313,
+    "height": 318,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "ice/cube"
+  },
+  {
+    "id": "sphere",
+    "name": "球冰",
+    "category": "ice",
+    "path": "assets/ice/sphere.png",
+    "source": "source_sheets/03_foam_ice.png",
+    "sourceRect": [
+      362,
+      362,
+      724,
+      724
+    ],
+    "width": 307,
+    "height": 300,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "ice/sphere"
+  },
+  {
+    "id": "diamond",
+    "name": "钻石冰",
+    "category": "ice",
+    "path": "assets/ice/diamond.png",
+    "source": "source_sheets/03_foam_ice.png",
+    "sourceRect": [
+      724,
+      362,
+      1086,
+      724
+    ],
+    "width": 341,
+    "height": 257,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "ice/diamond"
+  },
+  {
+    "id": "crushed",
+    "name": "碎冰",
+    "category": "ice",
+    "path": "assets/ice/crushed.png",
+    "source": "source_sheets/03_foam_ice.png",
+    "sourceRect": [
+      1086,
+      362,
+      1448,
+      724
+    ],
+    "width": 348,
+    "height": 183,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "ice/crushed"
+  },
+  {
+    "id": "petal",
+    "name": "花瓣冰",
+    "category": "ice",
+    "path": "assets/ice/petal.png",
+    "source": "source_sheets/03_foam_ice.png",
+    "sourceRect": [
+      1448,
+      362,
+      1810,
+      724
+    ],
+    "width": 297,
+    "height": 296,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "ice/petal"
+  },
+  {
+    "id": "spear",
+    "name": "长条冰",
+    "category": "ice",
+    "path": "assets/ice/spear.png",
+    "source": "source_sheets/03_foam_ice.png",
+    "sourceRect": [
+      1810,
+      362,
+      2172,
+      724
+    ],
+    "width": 355,
+    "height": 184,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "ice/spear"
+  },
+  {
+    "id": "lemon_wheel",
+    "name": "柠檬薄片",
+    "category": "fruit",
+    "path": "assets/fruit/lemon_wheel.png",
+    "source": "source_sheets/04_citrus_fruit.png",
+    "sourceRect": [
+      0,
+      0,
+      444,
+      444
+    ],
+    "width": 391,
+    "height": 392,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "fruit/lemon_wheel"
+  },
+  {
+    "id": "lime_wheel",
+    "name": "青柠薄片",
+    "category": "fruit",
+    "path": "assets/fruit/lime_wheel.png",
+    "source": "source_sheets/04_citrus_fruit.png",
+    "sourceRect": [
+      444,
+      0,
+      887,
+      444
+    ],
+    "width": 381,
+    "height": 387,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "fruit/lime_wheel"
+  },
+  {
+    "id": "dried_orange",
+    "name": "干橙片",
+    "category": "fruit",
+    "path": "assets/fruit/dried_orange.png",
+    "source": "source_sheets/04_citrus_fruit.png",
+    "sourceRect": [
+      887,
+      0,
+      1330,
+      444
+    ],
+    "width": 437,
+    "height": 398,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "fruit/dried_orange"
+  },
+  {
+    "id": "grapefruit",
+    "name": "西柚切片",
+    "category": "fruit",
+    "path": "assets/fruit/grapefruit.png",
+    "source": "source_sheets/04_citrus_fruit.png",
+    "sourceRect": [
+      1330,
+      0,
+      1774,
+      444
+    ],
+    "width": 433,
+    "height": 241,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "fruit/grapefruit"
+  },
+  {
+    "id": "orange_twist",
+    "name": "螺旋橙皮",
+    "category": "fruit",
+    "path": "assets/fruit/orange_twist.png",
+    "source": "source_sheets/04_citrus_fruit.png",
+    "sourceRect": [
+      0,
+      444,
+      444,
+      887
+    ],
+    "width": 238,
+    "height": 404,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "fruit/orange_twist"
+  },
+  {
+    "id": "lemon_twist",
+    "name": "卷曲柠檬皮",
+    "category": "fruit",
+    "path": "assets/fruit/lemon_twist.png",
+    "source": "source_sheets/04_citrus_fruit.png",
+    "sourceRect": [
+      444,
+      444,
+      887,
+      887
+    ],
+    "width": 265,
+    "height": 358,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "fruit/lemon_twist"
+  },
+  {
+    "id": "lime_wedge",
+    "name": "青柠角",
+    "category": "fruit",
+    "path": "assets/fruit/lime_wedge.png",
+    "source": "source_sheets/04_citrus_fruit.png",
+    "sourceRect": [
+      887,
+      444,
+      1330,
+      887
+    ],
+    "width": 369,
+    "height": 288,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "fruit/lime_wedge"
+  },
+  {
+    "id": "strawberry_half",
+    "name": "半颗草莓",
+    "category": "fruit",
+    "path": "assets/fruit/strawberry_half.png",
+    "source": "source_sheets/04_citrus_fruit.png",
+    "sourceRect": [
+      1330,
+      444,
+      1774,
+      887
+    ],
+    "width": 312,
+    "height": 397,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "fruit/strawberry_half"
+  },
+  {
+    "id": "blueberry_pick",
+    "name": "蓝莓串签",
+    "category": "fruit",
+    "path": "assets/fruit/blueberry_pick.png",
+    "source": "source_sheets/05_fruit.png",
+    "sourceRect": [
+      0,
+      0,
+      444,
+      444
+    ],
+    "width": 414,
+    "height": 151,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "fruit/blueberry_pick"
+  },
+  {
+    "id": "cherry_pick",
+    "name": "樱桃串签",
+    "category": "fruit",
+    "path": "assets/fruit/cherry_pick.png",
+    "source": "source_sheets/05_fruit.png",
+    "sourceRect": [
+      444,
+      0,
+      887,
+      444
+    ],
+    "width": 419,
+    "height": 268,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "fruit/cherry_pick"
+  },
+  {
+    "id": "passionfruit_half",
+    "name": "半颗百香果",
+    "category": "fruit",
+    "path": "assets/fruit/passionfruit_half.png",
+    "source": "source_sheets/05_fruit.png",
+    "sourceRect": [
+      887,
+      0,
+      1330,
+      444
+    ],
+    "width": 343,
+    "height": 315,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "fruit/passionfruit_half"
+  },
+  {
+    "id": "pineapple_wedge",
+    "name": "菠萝角",
+    "category": "fruit",
+    "path": "assets/fruit/pineapple_wedge.png",
+    "source": "source_sheets/05_fruit.png",
+    "sourceRect": [
+      1330,
+      0,
+      1774,
+      444
+    ],
+    "width": 339,
+    "height": 324,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "fruit/pineapple_wedge"
+  },
+  {
+    "id": "peach_fan",
+    "name": "蜜桃切片",
+    "category": "fruit",
+    "path": "assets/fruit/peach_fan.png",
+    "source": "source_sheets/05_fruit.png",
+    "sourceRect": [
+      0,
+      444,
+      444,
+      887
+    ],
+    "width": 407,
+    "height": 295,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "fruit/peach_fan"
+  },
+  {
+    "id": "lychee_pick",
+    "name": "荔枝串签",
+    "category": "fruit",
+    "path": "assets/fruit/lychee_pick.png",
+    "source": "source_sheets/05_fruit.png",
+    "sourceRect": [
+      444,
+      444,
+      887,
+      887
+    ],
+    "width": 408,
+    "height": 241,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "fruit/lychee_pick"
+  },
+  {
+    "id": "apple_fan",
+    "name": "苹果扇形薄片",
+    "category": "fruit",
+    "path": "assets/fruit/apple_fan.png",
+    "source": "source_sheets/05_fruit.png",
+    "sourceRect": [
+      887,
+      444,
+      1330,
+      887
+    ],
+    "width": 357,
+    "height": 352,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "fruit/apple_fan"
+  },
+  {
+    "id": "rosemary",
+    "name": "迷迭香",
+    "category": "botanical",
+    "path": "assets/botanical/rosemary.png",
+    "source": "source_sheets/06_botanical.png",
+    "sourceRect": [
+      0,
+      0,
+      362,
+      362
+    ],
+    "width": 235,
+    "height": 345,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "botanical/rosemary"
+  },
+  {
+    "id": "mint",
+    "name": "薄荷",
+    "category": "botanical",
+    "path": "assets/botanical/mint.png",
+    "source": "source_sheets/06_botanical.png",
+    "sourceRect": [
+      362,
+      0,
+      724,
+      362
+    ],
+    "width": 352,
+    "height": 290,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "botanical/mint"
+  },
+  {
+    "id": "thyme",
+    "name": "百里香",
+    "category": "botanical",
+    "path": "assets/botanical/thyme.png",
+    "source": "source_sheets/06_botanical.png",
+    "sourceRect": [
+      724,
+      0,
+      1086,
+      362
+    ],
+    "width": 210,
+    "height": 343,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "botanical/thyme"
+  },
+  {
+    "id": "basil",
+    "name": "罗勒",
+    "category": "botanical",
+    "path": "assets/botanical/basil.png",
+    "source": "source_sheets/06_botanical.png",
+    "sourceRect": [
+      1086,
+      0,
+      1448,
+      362
+    ],
+    "width": 335,
+    "height": 235,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "botanical/basil"
+  },
+  {
+    "id": "daisy",
+    "name": "小雏菊",
+    "category": "botanical",
+    "path": "assets/botanical/daisy.png",
+    "source": "source_sheets/06_botanical.png",
+    "sourceRect": [
+      0,
+      362,
+      362,
+      724
+    ],
+    "width": 273,
+    "height": 318,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "botanical/daisy"
+  },
+  {
+    "id": "rose",
+    "name": "玫瑰",
+    "category": "botanical",
+    "path": "assets/botanical/rose.png",
+    "source": "source_sheets/06_botanical.png",
+    "sourceRect": [
+      362,
+      362,
+      724,
+      724
+    ],
+    "width": 272,
+    "height": 299,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "botanical/rose"
+  },
+  {
+    "id": "viola",
+    "name": "紫罗兰",
+    "category": "botanical",
+    "path": "assets/botanical/viola.png",
+    "source": "source_sheets/06_botanical.png",
+    "sourceRect": [
+      724,
+      362,
+      1086,
+      724
+    ],
+    "width": 281,
+    "height": 287,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "botanical/viola"
+  },
+  {
+    "id": "lavender",
+    "name": "薰衣草",
+    "category": "botanical",
+    "path": "assets/botanical/lavender.png",
+    "source": "source_sheets/06_botanical.png",
+    "sourceRect": [
+      1086,
+      362,
+      1448,
+      724
+    ],
+    "width": 196,
+    "height": 345,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "botanical/lavender"
+  },
+  {
+    "id": "osmanthus",
+    "name": "桂花",
+    "category": "botanical",
+    "path": "assets/botanical/osmanthus.png",
+    "source": "source_sheets/06_botanical.png",
+    "sourceRect": [
+      0,
+      724,
+      362,
+      1086
+    ],
+    "width": 275,
+    "height": 277,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "botanical/osmanthus"
+  },
+  {
+    "id": "jasmine",
+    "name": "茉莉",
+    "category": "botanical",
+    "path": "assets/botanical/jasmine.png",
+    "source": "source_sheets/06_botanical.png",
+    "sourceRect": [
+      362,
+      724,
+      724,
+      1086
+    ],
+    "width": 305,
+    "height": 300,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "botanical/jasmine"
+  },
+  {
+    "id": "orchid",
+    "name": "兰花",
+    "category": "botanical",
+    "path": "assets/botanical/orchid.png",
+    "source": "source_sheets/06_botanical.png",
+    "sourceRect": [
+      724,
+      724,
+      1086,
+      1086
+    ],
+    "width": 327,
+    "height": 319,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "botanical/orchid"
+  },
+  {
+    "id": "rose_petals",
+    "name": "玫瑰花瓣",
+    "category": "botanical",
+    "path": "assets/botanical/rose_petals.png",
+    "source": "source_sheets/06_botanical.png",
+    "sourceRect": [
+      1086,
+      724,
+      1448,
+      1086
+    ],
+    "width": 319,
+    "height": 295,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "botanical/rose_petals"
+  },
+  {
+    "id": "gold_leaf",
+    "name": "金箔",
+    "category": "creative",
+    "path": "assets/creative/gold_leaf.png",
+    "source": "source_sheets/07_creative.png",
+    "sourceRect": [
+      0,
+      0,
+      438,
+      448
+    ],
+    "width": 438,
+    "height": 448,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "creative/gold_leaf"
+  },
+  {
+    "id": "silver_leaf",
+    "name": "银箔",
+    "category": "creative",
+    "path": "assets/creative/silver_leaf.png",
+    "source": "source_sheets/07_creative.png",
+    "sourceRect": [
+      438,
+      0,
+      876,
+      448
+    ],
+    "width": 438,
+    "height": 448,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "creative/silver_leaf"
+  },
+  {
+    "id": "sugar_rim",
+    "name": "糖霜杯沿",
+    "category": "creative",
+    "path": "assets/creative/sugar_rim.png",
+    "source": "source_sheets/07_creative.png",
+    "sourceRect": [
+      876,
+      0,
+      1314,
+      448
+    ],
+    "width": 438,
+    "height": 368,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "creative/sugar_rim"
+  },
+  {
+    "id": "salt_rim",
+    "name": "盐霜杯沿",
+    "category": "creative",
+    "path": "assets/creative/salt_rim.png",
+    "source": "source_sheets/07_creative.png",
+    "sourceRect": [
+      1314,
+      0,
+      1752,
+      448
+    ],
+    "width": 438,
+    "height": 272,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "creative/salt_rim"
+  },
+  {
+    "id": "gold_pick",
+    "name": "金色鸡尾酒签",
+    "category": "creative",
+    "path": "assets/creative/gold_pick.png",
+    "source": "source_sheets/07_creative.png",
+    "sourceRect": [
+      0,
+      448,
+      438,
+      897
+    ],
+    "width": 438,
+    "height": 449,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "creative/gold_pick"
+  },
+  {
+    "id": "cinnamon",
+    "name": "肉桂棒",
+    "category": "creative",
+    "path": "assets/creative/cinnamon.png",
+    "source": "source_sheets/07_creative.png",
+    "sourceRect": [
+      438,
+      448,
+      876,
+      897
+    ],
+    "width": 438,
+    "height": 422,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "creative/cinnamon"
+  },
+  {
+    "id": "chocolate",
+    "name": "巧克力碎",
+    "category": "creative",
+    "path": "assets/creative/chocolate.png",
+    "source": "source_sheets/07_creative.png",
+    "sourceRect": [
+      876,
+      448,
+      1314,
+      897
+    ],
+    "width": 438,
+    "height": 449,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "creative/chocolate"
+  },
+  {
+    "id": "condensation",
+    "name": "冷凝水珠",
+    "category": "vfx",
+    "path": "assets/vfx/condensation.png",
+    "source": "source_sheets/08_vfx.png",
+    "sourceRect": [
+      0,
+      0,
+      512,
+      512
+    ],
+    "width": 411,
+    "height": 335,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "vfx/condensation"
+  },
+  {
+    "id": "specular",
+    "name": "玻璃高光",
+    "category": "vfx",
+    "path": "assets/vfx/specular.png",
+    "source": "source_sheets/08_vfx.png",
+    "sourceRect": [
+      512,
+      0,
+      1024,
+      512
+    ],
+    "width": 178,
+    "height": 427,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "vfx/specular"
+  },
+  {
+    "id": "bubbles",
+    "name": "上升气泡",
+    "category": "vfx",
+    "path": "assets/vfx/bubbles.png",
+    "source": "source_sheets/08_vfx.png",
+    "sourceRect": [
+      1024,
+      0,
+      1536,
+      512
+    ],
+    "width": 183,
+    "height": 471,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "vfx/bubbles"
+  },
+  {
+    "id": "shimmer",
+    "name": "流动珠光",
+    "category": "vfx",
+    "path": "assets/vfx/shimmer.png",
+    "source": "source_sheets/08_vfx.png",
+    "sourceRect": [
+      0,
+      512,
+      512,
+      1024
+    ],
+    "width": 387,
+    "height": 482,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "vfx/shimmer"
+  },
+  {
+    "id": "smoke",
+    "name": "轻盈烟雾",
+    "category": "vfx",
+    "path": "assets/vfx/smoke.png",
+    "source": "source_sheets/08_vfx.png",
+    "sourceRect": [
+      512,
+      512,
+      1024,
+      1024
+    ],
+    "width": 231,
+    "height": 481,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "vfx/smoke"
+  },
+  {
+    "id": "balloon",
+    "name": "大肚高脚杯",
+    "category": "glass",
+    "path": "assets/glass/balloon.png",
+    "source": "source_sheets/09_extra_glass_fruit.png",
+    "sourceRect": [
+      0,
+      0,
+      512,
+      512
+    ],
+    "width": 348,
+    "height": 489,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "glass/balloon"
+  },
+  {
+    "id": "round_rocks",
+    "name": "球形威士忌杯",
+    "category": "glass",
+    "path": "assets/glass/round_rocks.png",
+    "source": "source_sheets/09_extra_glass_fruit.png",
+    "sourceRect": [
+      512,
+      0,
+      1024,
+      512
+    ],
+    "width": 398,
+    "height": 379,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "glass/round_rocks"
+  },
+  {
+    "id": "sidecar",
+    "name": "解构特调小杯",
+    "category": "glass",
+    "path": "assets/glass/sidecar.png",
+    "source": "source_sheets/09_extra_glass_fruit.png",
+    "sourceRect": [
+      1024,
+      0,
+      1536,
+      512
+    ],
+    "width": 222,
+    "height": 455,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "glass/sidecar"
+  },
+  {
+    "id": "grape_pick",
+    "name": "青提串签",
+    "category": "fruit",
+    "path": "assets/fruit/grape_pick.png",
+    "source": "source_sheets/09_extra_glass_fruit.png",
+    "sourceRect": [
+      0,
+      512,
+      512,
+      1024
+    ],
+    "width": 368,
+    "height": 464,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "fruit/grape_pick"
+  },
+  {
+    "id": "lime_helix",
+    "name": "螺旋青柠皮",
+    "category": "fruit",
+    "path": "assets/fruit/lime_helix.png",
+    "source": "source_sheets/09_extra_glass_fruit.png",
+    "sourceRect": [
+      512,
+      512,
+      1024,
+      1024
+    ],
+    "width": 200,
+    "height": 493,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "fruit/lime_helix"
+  },
+  {
+    "id": "apple_stack",
+    "name": "连续苹果切片",
+    "category": "fruit",
+    "path": "assets/fruit/apple_stack.png",
+    "source": "source_sheets/09_extra_glass_fruit.png",
+    "sourceRect": [
+      1024,
+      512,
+      1536,
+      1024
+    ],
+    "width": 394,
+    "height": 416,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "fruit/apple_stack"
+  },
+  {
+    "id": "choux",
+    "name": "迷你泡芙",
+    "category": "creative",
+    "path": "assets/creative/choux.png",
+    "source": "source_sheets/10_extra_dessert_effect.png",
+    "sourceRect": [
+      0,
+      0,
+      512,
+      512
+    ],
+    "width": 367,
+    "height": 377,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "creative/choux"
+  },
+  {
+    "id": "macaron",
+    "name": "马卡龙",
+    "category": "creative",
+    "path": "assets/creative/macaron.png",
+    "source": "source_sheets/10_extra_dessert_effect.png",
+    "sourceRect": [
+      512,
+      0,
+      1024,
+      512
+    ],
+    "width": 428,
+    "height": 337,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "creative/macaron"
+  },
+  {
+    "id": "caramel_shard",
+    "name": "焦糖脆片",
+    "category": "creative",
+    "path": "assets/creative/caramel_shard.png",
+    "source": "source_sheets/10_extra_dessert_effect.png",
+    "sourceRect": [
+      1024,
+      0,
+      1536,
+      512
+    ],
+    "width": 429,
+    "height": 450,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "creative/caramel_shard"
+  },
+  {
+    "id": "jam_marbling",
+    "name": "果酱晕染",
+    "category": "vfx",
+    "path": "assets/vfx/jam_marbling.png",
+    "source": "source_sheets/10_extra_dessert_effect.png",
+    "sourceRect": [
+      0,
+      512,
+      512,
+      1024
+    ],
+    "width": 496,
+    "height": 492,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "vfx/jam_marbling"
+  },
+  {
+    "id": "red_white_cloud",
+    "name": "红白云雾渐层",
+    "category": "vfx",
+    "path": "assets/vfx/red_white_cloud.png",
+    "source": "source_sheets/10_extra_dessert_effect.png",
+    "sourceRect": [
+      512,
+      512,
+      1024,
+      1024
+    ],
+    "width": 503,
+    "height": 407,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "vfx/red_white_cloud"
+  },
+  {
+    "id": "serving_tray",
+    "name": "精品托盘",
+    "category": "props",
+    "path": "assets/props/serving_tray.png",
+    "source": "source_sheets/10_extra_dessert_effect.png",
+    "sourceRect": [
+      1024,
+      512,
+      1536,
+      1024
+    ],
+    "width": 494,
+    "height": 293,
+    "usage": "sprite_candidate",
+    "alpha": true,
+    "key": "props/serving_tray"
+  }
+]

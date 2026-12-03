@@ -1,0 +1,54 @@
+Moodtail 摄影素材来源
+
+hero.webp
+首页酒吧摄影取自用户提供的视觉参考图。裁切保留酒杯、金属工具、灯具与酒架。
+
+bench.webp
+背景酒架摄影 Rachel Claire，Stylish interior of bar in restaurant
+https://www.pexels.com/photo/stylish-interior-of-bar-in-restaurant-5490965/
+前景台面纹理取自用户提供的视觉参考图。
+
+card-amber.webp
+Nadin Sh，Whiskey With Ice Cubes and Orange Peel in Lowball Glass
+https://www.pexels.com/photo/whiskey-with-ice-cubes-and-orange-peel-in-lowball-glass-19252758/
+
+card-garden.webp
+Gerardo Pantoja，Refreshing Green Cocktail in Martini Glass
+https://www.pexels.com/photo/refreshing-green-cocktail-in-martini-glass-35087284/
+
+card-rose.webp
+long zhang，Elegant Pink Cocktail with Edible Flower Garnish
+https://www.pexels.com/photo/elegant-pink-cocktail-with-edible-flower-garnish-33772822/
+
+Pexels 摄影按 Pexels License 在本应用内使用和裁切
+https://www.pexels.com/license/
+
+摄影棚背景另用以下 Pexels 摄影。Golden Hour、Botanical、Blue Hour 的台面纹理来自用户视觉参考图。
+
+studio/golden.webp
+Yifan Lai，Warm Sunlit Interior of Abandoned Room
+https://www.pexels.com/photo/warm-sunlit-interior-of-abandoned-room-40636406/
+
+studio/botanical.webp
+Baarast Project，A Dark Green Fern Leaves
+https://www.pexels.com/photo/a-dark-green-fern-leaves-13623464/
+
+studio/blue.webp
+DEBRAJ ROY，Bokeh Photography of City Lights during Night Time
+https://www.pexels.com/photo/bokeh-photography-of-city-lights-during-night-time-13678344/
+
+studio/silk.webp
+Davis Vidal，Close-Up Photo of a Smooth Cream Textile
+https://www.pexels.com/photo/close-up-photo-of-a-smooth-cream-textile-8465992/
+Karen Laårk Boshoff，Luxurious Pearl Bracelet and Necklace
+https://www.pexels.com/photo/luxurious-pearl-bracelet-and-necklace-7743044/
+
+studio/minimal.webp
+Igor Kocka，Minimalist Sunlit Wall with Geometric Shadows
+https://www.pexels.com/photo/minimalist-sunlit-wall-with-geometric-shadows-33740221/
+
+bar-v2.webp · Moodtail V2 沉浸式空吧台
+主场景的玻璃灯罩、黄铜灯座、酒红帷幕、装饰艺术扇形壁灯、绒布与铜台面取自用户提供的画面；外围酒架使用 Rachel Claire 的酒吧内景照片。动态成品杯和工具由应用另行渲染。
+https://www.pexels.com/photo/stylish-interior-of-bar-in-restaurant-5490965/
+https://www.pexels.com/license/
+本地原始素材保存在项目 artwork/bar-v2-sources 文件夹。

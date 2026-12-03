@@ -1,0 +1,1164 @@
+[
+  {
+    "id": "mbti-intj",
+    "category": "MBTI特调",
+    "tag": "INTJ",
+    "name": "午夜独白",
+    "color": "冷银与墨黑",
+    "glass": "马天尼杯＋解构小杯",
+    "ingredients": [
+      {
+        "display": "干金酒 45 ml"
+      },
+      {
+        "display": "干味美思 15 ml"
+      },
+      {
+        "display": "柠檬皮 1片"
+      },
+      {
+        "display": "绿橄榄 1颗"
+      },
+      {
+        "display": "冰块 1份"
+      }
+    ],
+    "steps": [
+      "冷却主杯和小杯",
+      "将金酒与干味美思加冰搅拌",
+      "滤入主杯",
+      "橄榄串签放入独立小杯，同托盘出品"
+    ],
+    "flavor": "清冽、草本、微苦",
+    "description": "以克制的结构留出思考的空间。",
+    "image": "fixed_drinks/INTJ.jpg",
+    "editable": false,
+    "recipeNote": "原创虚拟游戏创意配方，未经实际试调验证；呈现效果为设计示意。"
+  },
+  {
+    "id": "mbti-intp",
+    "category": "MBTI特调",
+    "tag": "INTP",
+    "name": "平行宇宙",
+    "color": "蓝紫与银白",
+    "glass": "球形威士忌杯",
+    "ingredients": [
+      {
+        "display": "金酒 30 ml"
+      },
+      {
+        "display": "蝶豆花茶 45 ml"
+      },
+      {
+        "display": "蓝莓汁 20 ml"
+      },
+      {
+        "display": "青柠汁 10 ml"
+      },
+      {
+        "display": "糖浆 10 ml"
+      },
+      {
+        "display": "食用珠光粉 少许"
+      },
+      {
+        "display": "球冰 1块"
+      }
+    ],
+    "steps": [
+      "将基底、茶与果汁调和",
+      "球冰置杯中",
+      "滤入酒液",
+      "加入可食用珠光粉并轻轻搅出漩涡"
+    ],
+    "flavor": "果香、清酸、花草",
+    "description": "把无尽的假设化作一束旋转的星光。",
+    "image": "fixed_drinks/INTP.jpg",
+    "editable": false,
+    "recipeNote": "原创虚拟游戏创意配方，未经实际试调验证；呈现效果为设计示意。"
+  },
+  {
+    "id": "mbti-entj",
+    "category": "MBTI特调",
+    "tag": "ENTJ",
+    "name": "黄金帝国",
+    "color": "赤金与琥珀",
+    "glass": "古典杯",
+    "ingredients": [
+      {
+        "display": "威士忌 45 ml"
+      },
+      {
+        "display": "橙味糖浆 10 ml"
+      },
+      {
+        "display": "芳香苦精 2滴"
+      },
+      {
+        "display": "方冰 1块"
+      },
+      {
+        "display": "焦糖脆片 1片"
+      }
+    ],
+    "steps": [
+      "加冰搅拌威士忌、糖浆与苦精",
+      "大方冰置杯",
+      "滤入酒液",
+      "将焦糖脆片靠冰斜立"
+    ],
+    "flavor": "醇厚、焦糖、微苦",
+    "description": "锋芒不必喧哗，黄金自有重量。",
+    "image": "fixed_drinks/ENTJ.jpg",
+    "editable": false,
+    "recipeNote": "原创虚拟游戏创意配方，未经实际试调验证；呈现效果为设计示意。"
+  },
+  {
+    "id": "mbti-entp",
+    "category": "MBTI特调",
+    "tag": "ENTP",
+    "name": "美丽混沌",
+    "color": "紫红与橙黄",
+    "glass": "飓风杯",
+    "ingredients": [
+      {
+        "display": "朗姆酒 30 ml"
+      },
+      {
+        "display": "橙汁 55 ml"
+      },
+      {
+        "display": "百香果浆 20 ml"
+      },
+      {
+        "display": "蔓越莓汁 30 ml"
+      },
+      {
+        "display": "冰块 1份"
+      },
+      {
+        "display": "橙皮 1条"
+      }
+    ],
+    "steps": [
+      "摇匀朗姆、橙汁与百香果",
+      "注入冰杯",
+      "沿杯壁加入蔓越莓汁形成晕染",
+      "卷橙皮置于杯沿"
+    ],
+    "flavor": "明亮果酸、热带果香",
+    "description": "让矛盾在同一只玻璃杯中相遇。",
+    "image": "fixed_drinks/ENTP.jpg",
+    "editable": false,
+    "recipeNote": "原创虚拟游戏创意配方，未经实际试调验证；呈现效果为设计示意。"
+  },
+  {
+    "id": "mbti-infj",
+    "category": "MBTI特调",
+    "tag": "INFJ",
+    "name": "静谧深处",
+    "color": "深蓝与暮紫",
+    "glass": "碟形香槟杯",
+    "ingredients": [
+      {
+        "display": "金酒 35 ml"
+      },
+      {
+        "display": "蝶豆花茶 40 ml"
+      },
+      {
+        "display": "蓝莓汁 15 ml"
+      },
+      {
+        "display": "柠檬汁 10 ml"
+      },
+      {
+        "display": "接骨木花糖浆 10 ml"
+      },
+      {
+        "display": "可食用花瓣 3片"
+      },
+      {
+        "display": "冰块 1份"
+      }
+    ],
+    "steps": [
+      "冷却酒杯",
+      "将金酒、蓝莓、糖浆和柠檬汁加冰摇匀",
+      "滤入杯中",
+      "缓慢加入茶液形成渐变",
+      "点缀花瓣"
+    ],
+    "flavor": "幽微花香、清酸",
+    "description": "安静的表面之下，是辽阔而细腻的世界。",
+    "image": "fixed_drinks/INFJ.jpg",
+    "editable": false,
+    "recipeNote": "原创虚拟游戏创意配方，未经实际试调验证；呈现效果为设计示意。"
+  },
+  {
+    "id": "mbti-infp",
+    "category": "MBTI特调",
+    "tag": "INFP",
+    "name": "梦境收藏家",
+    "color": "淡紫与淡粉",
+    "glass": "柯林斯杯",
+    "ingredients": [
+      {
+        "display": "金酒 25 ml"
+      },
+      {
+        "display": "荔枝汁 50 ml"
+      },
+      {
+        "display": "薰衣草糖浆 10 ml"
+      },
+      {
+        "display": "柠檬汁 10 ml"
+      },
+      {
+        "display": "苏打水 50 ml"
+      },
+      {
+        "display": "可食用泡沫液 25 ml"
+      },
+      {
+        "display": "珠光粉 少许"
+      },
+      {
+        "display": "可食用紫罗兰 1朵"
+      },
+      {
+        "display": "冰块 1份"
+      }
+    ],
+    "steps": [
+      "摇匀金酒、果汁与糖浆",
+      "滤入杯中",
+      "加苏打与珠光",
+      "独立打发泡沫液后轻铺杯顶",
+      "点缀紫罗兰"
+    ],
+    "flavor": "花香、清甜、微酸",
+    "description": "把未说出口的想象收藏成柔软的颜色。",
+    "image": "fixed_drinks/INFP.jpg",
+    "editable": false,
+    "recipeNote": "原创虚拟游戏创意配方，未经实际试调验证；呈现效果为设计示意。"
+  },
+  {
+    "id": "mbti-enfj",
+    "category": "MBTI特调",
+    "tag": "ENFJ",
+    "name": "温柔引力",
+    "color": "蜜桃暖橙",
+    "glass": "大肚高脚杯",
+    "ingredients": [
+      {
+        "display": "金酒 30 ml"
+      },
+      {
+        "display": "蜜桃汁 65 ml"
+      },
+      {
+        "display": "茉莉茶 30 ml"
+      },
+      {
+        "display": "蜂蜜糖浆 10 ml"
+      },
+      {
+        "display": "方冰 1块"
+      },
+      {
+        "display": "蜜桃薄片 2片"
+      },
+      {
+        "display": "可食用小花 1朵"
+      }
+    ],
+    "steps": [
+      "摇匀液体",
+      "滤入装有大方冰的杯中",
+      "把蜜桃片与小花可靠地放在冰面"
+    ],
+    "flavor": "温和果香、花香",
+    "description": "像暖光一样，令人愿意靠近。",
+    "image": "fixed_drinks/ENFJ.jpg",
+    "editable": false,
+    "recipeNote": "原创虚拟游戏创意配方，未经实际试调验证；呈现效果为设计示意。"
+  },
+  {
+    "id": "mbti-enfp",
+    "category": "MBTI特调",
+    "tag": "ENFP",
+    "name": "自由盛放",
+    "color": "彩虹多色",
+    "glass": "高球杯",
+    "ingredients": [
+      {
+        "display": "无酒精基底 30 ml"
+      },
+      {
+        "display": "红石榴糖浆 15 ml"
+      },
+      {
+        "display": "橙汁 25 ml"
+      },
+      {
+        "display": "芒果汁 25 ml"
+      },
+      {
+        "display": "青苹果汁 25 ml"
+      },
+      {
+        "display": "蓝色柑橘糖浆饮料 25 ml"
+      },
+      {
+        "display": "葡萄饮料 25 ml"
+      },
+      {
+        "display": "可食用花 2朵"
+      }
+    ],
+    "steps": [
+      "按游戏中的色层顺序独立准备各色液体",
+      "逐层缓慢注入杯内（游戏视觉模拟）",
+      "不再摇匀",
+      "杯沿点缀小花"
+    ],
+    "flavor": "缤纷果香、清甜",
+    "description": "每一种颜色都是一种可能。",
+    "image": "fixed_drinks/ENFP.jpg",
+    "editable": false,
+    "recipeNote": "原创虚拟游戏创意配方，未经实际试调验证；呈现效果为设计示意。"
+  },
+  {
+    "id": "mbti-istj",
+    "category": "MBTI特调",
+    "tag": "ISTJ",
+    "name": "永恒经典",
+    "color": "深琥珀",
+    "glass": "古典杯",
+    "ingredients": [
+      {
+        "display": "威士忌 45 ml"
+      },
+      {
+        "display": "糖浆 5 ml"
+      },
+      {
+        "display": "芳香苦精 2滴"
+      },
+      {
+        "display": "大方冰 1块"
+      },
+      {
+        "display": "橙皮 1条"
+      }
+    ],
+    "steps": [
+      "加冰搅拌酒液",
+      "将大方冰置入杯内",
+      "滤入酒液",
+      "橙皮扭转后置杯沿"
+    ],
+    "flavor": "醇厚、柑橘、微苦",
+    "description": "让时间替经典证明自己。",
+    "image": "fixed_drinks/ISTJ.jpg",
+    "editable": false,
+    "recipeNote": "原创虚拟游戏创意配方，未经实际试调验证；呈现效果为设计示意。"
+  },
+  {
+    "id": "mbti-isfj",
+    "category": "MBTI特调",
+    "tag": "ISFJ",
+    "name": "温柔旧时光",
+    "color": "奶白与浅杏",
+    "glass": "柯林斯杯",
+    "ingredients": [
+      {
+        "display": "无酒精基底 30 ml"
+      },
+      {
+        "display": "杏子汁 20 ml"
+      },
+      {
+        "display": "香草糖浆 10 ml"
+      },
+      {
+        "display": "柠檬汁 10 ml"
+      },
+      {
+        "display": "奶油 20 ml"
+      },
+      {
+        "display": "巴氏杀菌蛋白或合适泡沫基底 20 ml"
+      },
+      {
+        "display": "苏打水 45 ml"
+      },
+      {
+        "display": "迷你泡芙 1个"
+      },
+      {
+        "display": "冰块 1份"
+      }
+    ],
+    "steps": [
+      "将基底、果汁、糖浆和奶油、泡沫基底摇匀",
+      "加冰再摇后滤入杯",
+      "最后加苏打形成高泡沫",
+      "放迷你泡芙"
+    ],
+    "flavor": "香草、柔滑、浅果香",
+    "description": "一口柔软的回忆，像熟悉的灯光。",
+    "image": "fixed_drinks/ISFJ.jpg",
+    "editable": false,
+    "recipeNote": "原创虚拟游戏创意配方，未经实际试调验证；呈现效果为设计示意。"
+  },
+  {
+    "id": "mbti-estj",
+    "category": "MBTI特调",
+    "tag": "ESTJ",
+    "name": "黄金秩序",
+    "color": "香槟金与深琥珀",
+    "glass": "古典杯",
+    "ingredients": [
+      {
+        "display": "威士忌 35 ml"
+      },
+      {
+        "display": "苹果汁 25 ml"
+      },
+      {
+        "display": "蜂蜜糖浆 15 ml"
+      },
+      {
+        "display": "淡色茶汤 40 ml"
+      },
+      {
+        "display": "钻石冰 1块"
+      },
+      {
+        "display": "食用金箔 少许"
+      }
+    ],
+    "steps": [
+      "先混合琥珀基底",
+      "放入钻石冰",
+      "缓慢加入淡色茶汤形成视觉层次",
+      "少量金箔点缀冰面"
+    ],
+    "flavor": "醇厚、果香、茶香",
+    "description": "坚定有序，也保有光彩。",
+    "image": "fixed_drinks/ESTJ.jpg",
+    "editable": false,
+    "recipeNote": "原创虚拟游戏创意配方，未经实际试调验证；呈现效果为设计示意。"
+  },
+  {
+    "id": "mbti-esfj",
+    "category": "MBTI特调",
+    "tag": "ESFJ",
+    "name": "甜蜜来信",
+    "color": "珊瑚粉与奶白",
+    "glass": "碟形香槟杯",
+    "ingredients": [
+      {
+        "display": "伏特加 25 ml"
+      },
+      {
+        "display": "草莓汁 45 ml"
+      },
+      {
+        "display": "香草糖浆 10 ml"
+      },
+      {
+        "display": "柠檬汁 10 ml"
+      },
+      {
+        "display": "泡沫基底 20 ml"
+      },
+      {
+        "display": "粉色马卡龙 1个"
+      },
+      {
+        "display": "莓果碎 少许"
+      },
+      {
+        "display": "冰块 1份"
+      }
+    ],
+    "steps": [
+      "摇匀液体",
+      "滤入冷却酒杯",
+      "盖上细腻泡沫",
+      "将马卡龙稳妥置于杯沿并点缀少量莓果碎"
+    ],
+    "flavor": "莓果、甜香、绵密",
+    "description": "把关怀写成一封甜蜜的来信。",
+    "image": "fixed_drinks/ESFJ.jpg",
+    "editable": false,
+    "recipeNote": "原创虚拟游戏创意配方，未经实际试调验证；呈现效果为设计示意。"
+  },
+  {
+    "id": "mbti-istp",
+    "category": "MBTI特调",
+    "tag": "ISTP",
+    "name": "钢与烟",
+    "color": "银灰与烟琥珀",
+    "glass": "球形威士忌杯",
+    "ingredients": [
+      {
+        "display": "威士忌 45 ml"
+      },
+      {
+        "display": "乌龙茶 20 ml"
+      },
+      {
+        "display": "枫糖浆 5 ml"
+      },
+      {
+        "display": "球冰 1块"
+      },
+      {
+        "display": "烟熏风味糖浆 少许"
+      }
+    ],
+    "steps": [
+      "加冰搅拌液体",
+      "滤入装球冰的杯中",
+      "加入少量烟熏风味糖浆",
+      "游戏播放轻烟视觉特效（非真实烟雾操作）"
+    ],
+    "flavor": "沉稳、茶香、烟熏风味",
+    "description": "简洁而锋利，精准胜过繁复。",
+    "image": "fixed_drinks/ISTP.jpg",
+    "editable": false,
+    "recipeNote": "原创虚拟游戏创意配方，未经实际试调验证；呈现效果为设计示意。"
+  },
+  {
+    "id": "mbti-isfp",
+    "category": "MBTI特调",
+    "tag": "ISFP",
+    "name": "秘密花园",
+    "color": "翡翠绿与淡黄",
+    "glass": "大肚高脚杯",
+    "ingredients": [
+      {
+        "display": "金酒 25 ml"
+      },
+      {
+        "display": "青提汁 55 ml"
+      },
+      {
+        "display": "茉莉茶 40 ml"
+      },
+      {
+        "display": "柠檬汁 10 ml"
+      },
+      {
+        "display": "蜂蜜糖浆 5 ml"
+      },
+      {
+        "display": "方冰 1块"
+      },
+      {
+        "display": "青提串签 1支"
+      },
+      {
+        "display": "薄荷 1枝"
+      },
+      {
+        "display": "可食用花 1朵"
+      }
+    ],
+    "steps": [
+      "摇匀液体",
+      "滤入装方冰的杯中",
+      "青提串签横靠杯口",
+      "搭配薄荷和小花"
+    ],
+    "flavor": "清爽果香、花草",
+    "description": "有一座花园，只为自己的感受盛开。",
+    "image": "fixed_drinks/ISFP.jpg",
+    "editable": false,
+    "recipeNote": "原创虚拟游戏创意配方，未经实际试调验证；呈现效果为设计示意。"
+  },
+  {
+    "id": "mbti-estp",
+    "category": "MBTI特调",
+    "tag": "ESTP",
+    "name": "炽热瞬间",
+    "color": "鲜红与亮橙",
+    "glass": "飓风杯",
+    "ingredients": [
+      {
+        "display": "龙舌兰 30 ml"
+      },
+      {
+        "display": "橙汁 55 ml"
+      },
+      {
+        "display": "百香果浆 25 ml"
+      },
+      {
+        "display": "红石榴糖浆 15 ml"
+      },
+      {
+        "display": "苏打水 30 ml"
+      },
+      {
+        "display": "冰块 1份"
+      },
+      {
+        "display": "焦糖脆片 1片"
+      }
+    ],
+    "steps": [
+      "摇匀龙舌兰、橙汁与百香果",
+      "注入冰杯",
+      "沿杯壁加石榴糖浆",
+      "补苏打并装饰焦糖片"
+    ],
+    "flavor": "热带果香、清酸、气泡",
+    "description": "把当下活成明亮的一瞬。",
+    "image": "fixed_drinks/ESTP.jpg",
+    "editable": false,
+    "recipeNote": "原创虚拟游戏创意配方，未经实际试调验证；呈现效果为设计示意。"
+  },
+  {
+    "id": "mbti-esfp",
+    "category": "MBTI特调",
+    "tag": "ESFP",
+    "name": "香槟派对",
+    "color": "香槟金与粉色",
+    "glass": "细长香槟杯",
+    "ingredients": [
+      {
+        "display": "桃红起泡酒 90 ml"
+      },
+      {
+        "display": "蜜桃汁 25 ml"
+      },
+      {
+        "display": "接骨木花糖浆 5 ml"
+      },
+      {
+        "display": "食用金箔 少许"
+      },
+      {
+        "display": "可食用粉色花瓣 1片"
+      }
+    ],
+    "steps": [
+      "冷却杯",
+      "加入蜜桃汁和糖浆",
+      "缓慢补入起泡酒",
+      "点缀金箔和花瓣"
+    ],
+    "flavor": "轻盈、气泡、花果香",
+    "description": "让快乐成为可以看见的闪光。",
+    "image": "fixed_drinks/ESFP.jpg",
+    "editable": false,
+    "recipeNote": "原创虚拟游戏创意配方，未经实际试调验证；呈现效果为设计示意。"
+  },
+  {
+    "id": "zodiac-aries",
+    "category": "星座特调",
+    "tag": "白羊座",
+    "name": "初火",
+    "color": "赤红与金橙",
+    "glass": "飓风杯",
+    "ingredients": [
+      {
+        "display": "朗姆酒 30 ml"
+      },
+      {
+        "display": "橙汁 55 ml"
+      },
+      {
+        "display": "百香果浆 20 ml"
+      },
+      {
+        "display": "红石榴糖浆 15 ml"
+      },
+      {
+        "display": "冰块 1份"
+      },
+      {
+        "display": "焦糖脆片 1片"
+      }
+    ],
+    "steps": [
+      "摇匀朗姆和果汁",
+      "注杯",
+      "沿杯壁加入糖浆形成火焰渐层",
+      "将焦糖脆片斜靠冰块"
+    ],
+    "flavor": "酸甜、热带果香",
+    "description": "从第一束火开始，勇敢地往前。",
+    "image": "fixed_drinks/aries.jpg",
+    "editable": false,
+    "recipeNote": "原创虚拟游戏创意配方，未经实际试调验证；呈现效果为设计示意。"
+  },
+  {
+    "id": "zodiac-taurus",
+    "category": "星座特调",
+    "tag": "金牛座",
+    "name": "丝绒甜梦",
+    "color": "莓果粉与奶白",
+    "glass": "柯林斯杯",
+    "ingredients": [
+      {
+        "display": "无酒精基底 30 ml"
+      },
+      {
+        "display": "草莓汁 45 ml"
+      },
+      {
+        "display": "覆盆子果酱 15 ml"
+      },
+      {
+        "display": "奶油 20 ml"
+      },
+      {
+        "display": "香草糖浆 10 ml"
+      },
+      {
+        "display": "柠檬汁 5 ml"
+      },
+      {
+        "display": "泡沫基底 20 ml"
+      },
+      {
+        "display": "迷你泡芙 1个"
+      },
+      {
+        "display": "冰块 1份"
+      }
+    ],
+    "steps": [
+      "摇匀基底、果汁、奶油与糖浆",
+      "沿杯壁轻涂果酱形成纹理",
+      "滤入酒液",
+      "独立打发泡沫覆盖顶部",
+      "置迷你泡芙"
+    ],
+    "flavor": "绵密、莓果、香草",
+    "description": "把感官的幸福变成一杯柔软甜梦。",
+    "image": "fixed_drinks/taurus.jpg",
+    "editable": false,
+    "recipeNote": "原创虚拟游戏创意配方，未经实际试调验证；呈现效果为设计示意。"
+  },
+  {
+    "id": "zodiac-gemini",
+    "category": "星座特调",
+    "tag": "双子座",
+    "name": "双面镜像",
+    "color": "粉红与湖蓝",
+    "glass": "碟形香槟杯×2",
+    "ingredients": [
+      {
+        "display": "无酒精基底 40 ml（两杯合计）"
+      },
+      {
+        "display": "粉杯：荔枝汁 35 ml、玫瑰糖浆 5 ml、柠檬汁 5 ml"
+      },
+      {
+        "display": "蓝杯：蝶豆花茶 35 ml、青柠糖浆饮料 5 ml"
+      },
+      {
+        "display": "食用花 2朵"
+      },
+      {
+        "display": "冰块 1份"
+      }
+    ],
+    "steps": [
+      "将基底平均分成两份",
+      "分别调和粉杯和蓝杯材料",
+      "各自过滤注入两只小杯",
+      "分别点缀不同色小花，托盘成对出品"
+    ],
+    "flavor": "花果香、清爽",
+    "description": "两种色彩，都是完整的自己。",
+    "image": "fixed_drinks/gemini.jpg",
+    "editable": false,
+    "recipeNote": "原创虚拟游戏创意配方，未经实际试调验证；呈现效果为设计示意。"
+  },
+  {
+    "id": "zodiac-cancer",
+    "category": "星座特调",
+    "tag": "巨蟹座",
+    "name": "月下潮汐",
+    "color": "月白与浅蓝",
+    "glass": "球形威士忌杯",
+    "ingredients": [
+      {
+        "display": "无酒精基底 30 ml"
+      },
+      {
+        "display": "椰子水 60 ml"
+      },
+      {
+        "display": "蝶豆花茶 25 ml"
+      },
+      {
+        "display": "荔枝汁 15 ml"
+      },
+      {
+        "display": "食用珠光粉 少许"
+      },
+      {
+        "display": "球冰 1块"
+      },
+      {
+        "display": "可食用白花 1朵"
+      }
+    ],
+    "steps": [
+      "混合椰子水、基底与荔枝汁",
+      "球冰入杯",
+      "加少量蝶豆花茶形成月光般渐层",
+      "轻拌珠光并置花"
+    ],
+    "flavor": "轻柔、椰香、清甜",
+    "description": "月亮牵引潮汐，也牵引那些温柔的记忆。",
+    "image": "fixed_drinks/cancer.jpg",
+    "editable": false,
+    "recipeNote": "原创虚拟游戏创意配方，未经实际试调验证；呈现效果为设计示意。"
+  },
+  {
+    "id": "zodiac-leo",
+    "category": "星座特调",
+    "tag": "狮子座",
+    "name": "太阳加冕",
+    "color": "金黄与琥珀",
+    "glass": "大肚高脚杯",
+    "ingredients": [
+      {
+        "display": "威士忌 30 ml"
+      },
+      {
+        "display": "橙汁 45 ml"
+      },
+      {
+        "display": "蜂蜜糖浆 10 ml"
+      },
+      {
+        "display": "苏打水 40 ml"
+      },
+      {
+        "display": "大冰块 1份"
+      },
+      {
+        "display": "干橙片 1片"
+      },
+      {
+        "display": "食用金箔 少许"
+      }
+    ],
+    "steps": [
+      "摇匀威士忌、橙汁及蜂蜜",
+      "滤入冰杯",
+      "补苏打",
+      "将干橙片作太阳造型置杯沿并点缀金箔"
+    ],
+    "flavor": "柑橘、微甜、气泡",
+    "description": "不必借光，太阳本就耀眼。",
+    "image": "fixed_drinks/leo.jpg",
+    "editable": false,
+    "recipeNote": "原创虚拟游戏创意配方，未经实际试调验证；呈现效果为设计示意。"
+  },
+  {
+    "id": "zodiac-virgo",
+    "category": "星座特调",
+    "tag": "处女座",
+    "name": "青庭序曲",
+    "color": "浅绿清透",
+    "glass": "郁金香高脚杯",
+    "ingredients": [
+      {
+        "display": "金酒 30 ml"
+      },
+      {
+        "display": "茉莉花茶 60 ml"
+      },
+      {
+        "display": "青提汁 40 ml"
+      },
+      {
+        "display": "青柠汁 5 ml"
+      },
+      {
+        "display": "糖浆 5 ml"
+      },
+      {
+        "display": "方冰 1块"
+      },
+      {
+        "display": "青提串签 1支"
+      },
+      {
+        "display": "薄荷 1枝"
+      }
+    ],
+    "steps": [
+      "摇匀液体",
+      "滤入大方冰杯",
+      "葡萄串签平稳横在杯口，薄荷轻靠一侧"
+    ],
+    "flavor": "茉莉、青提、清酸",
+    "description": "清澈的细节，成就恰到好处的秩序。",
+    "image": "fixed_drinks/virgo.jpg",
+    "editable": false,
+    "recipeNote": "原创虚拟游戏创意配方，未经实际试调验证；呈现效果为设计示意。"
+  },
+  {
+    "id": "zodiac-libra",
+    "category": "星座特调",
+    "tag": "天秤座",
+    "name": "恰到好处",
+    "color": "淡粉与香槟金",
+    "glass": "碟形香槟杯",
+    "ingredients": [
+      {
+        "display": "金酒 25 ml"
+      },
+      {
+        "display": "蜜桃汁 35 ml"
+      },
+      {
+        "display": "西柚汁 20 ml"
+      },
+      {
+        "display": "玫瑰糖浆 10 ml"
+      },
+      {
+        "display": "柠檬皮 1条"
+      },
+      {
+        "display": "可食用玫瑰花瓣 1片"
+      },
+      {
+        "display": "冰块 1份"
+      }
+    ],
+    "steps": [
+      "调和金酒与蜜桃汁",
+      "滤入冷杯",
+      "缓加西柚与糖浆形成柔和两色",
+      "杯沿放一片花瓣与细果皮"
+    ],
+    "flavor": "甜酸平衡、花果香",
+    "description": "在浪漫与理性之间找到美的平衡。",
+    "image": "fixed_drinks/libra.jpg",
+    "editable": false,
+    "recipeNote": "原创虚拟游戏创意配方，未经实际试调验证；呈现效果为设计示意。"
+  },
+  {
+    "id": "zodiac-scorpio",
+    "category": "星座特调",
+    "tag": "天蝎座",
+    "name": "深红秘境",
+    "color": "宝石红与乳白",
+    "glass": "古典杯",
+    "ingredients": [
+      {
+        "display": "伏特加 25 ml"
+      },
+      {
+        "display": "荔枝汁 45 ml"
+      },
+      {
+        "display": "椰子水 35 ml"
+      },
+      {
+        "display": "蔓越莓汁 35 ml"
+      },
+      {
+        "display": "红石榴糖浆 5 ml"
+      },
+      {
+        "display": "冰块 1份"
+      }
+    ],
+    "steps": [
+      "摇匀伏特加、荔枝与椰子水",
+      "滤入冰杯",
+      "另将红色果汁与糖浆混合",
+      "缓慢浮层，游戏呈现红白云雾渐层"
+    ],
+    "flavor": "深浓莓果、清甜",
+    "description": "神秘不是遮掩，而是尚未被看见的深度。",
+    "image": "fixed_drinks/scorpio.jpg",
+    "editable": false,
+    "recipeNote": "原创虚拟游戏创意配方，未经实际试调验证；呈现效果为设计示意。"
+  },
+  {
+    "id": "zodiac-sagittarius",
+    "category": "星座特调",
+    "tag": "射手座",
+    "name": "无尽地平线",
+    "color": "落日橙与明黄",
+    "glass": "高球杯",
+    "ingredients": [
+      {
+        "display": "朗姆酒 30 ml"
+      },
+      {
+        "display": "菠萝汁 55 ml"
+      },
+      {
+        "display": "橙汁 45 ml"
+      },
+      {
+        "display": "红石榴糖浆 15 ml"
+      },
+      {
+        "display": "苏打水 30 ml"
+      },
+      {
+        "display": "冰块 1份"
+      },
+      {
+        "display": "菠萝角 1片"
+      }
+    ],
+    "steps": [
+      "摇匀朗姆及果汁",
+      "滤入冰杯",
+      "加石榴糖浆渐层",
+      "补苏打",
+      "菠萝角置杯沿"
+    ],
+    "flavor": "热带果香、清爽",
+    "description": "地平线从不是尽头，而是下一站。",
+    "image": "fixed_drinks/sagittarius.jpg",
+    "editable": false,
+    "recipeNote": "原创虚拟游戏创意配方，未经实际试调验证；呈现效果为设计示意。"
+  },
+  {
+    "id": "zodiac-capricorn",
+    "category": "星座特调",
+    "tag": "摩羯座",
+    "name": "山巅之上",
+    "color": "深棕与墨绿",
+    "glass": "古典杯",
+    "ingredients": [
+      {
+        "display": "威士忌 40 ml"
+      },
+      {
+        "display": "乌龙茶 30 ml"
+      },
+      {
+        "display": "枫糖浆 5 ml"
+      },
+      {
+        "display": "芳香苦精 1滴"
+      },
+      {
+        "display": "雕塑冰 1块"
+      },
+      {
+        "display": "百里香 1枝"
+      }
+    ],
+    "steps": [
+      "加冰搅拌基底与茶",
+      "滤入带雕塑冰的杯中",
+      "百里香靠冰轻插"
+    ],
+    "flavor": "木质、茶韵、微苦",
+    "description": "沉稳的每一步，都有抵达山巅的力量。",
+    "image": "fixed_drinks/capricorn.jpg",
+    "editable": false,
+    "recipeNote": "原创虚拟游戏创意配方，未经实际试调验证；呈现效果为设计示意。"
+  },
+  {
+    "id": "zodiac-aquarius",
+    "category": "星座特调",
+    "tag": "水瓶座",
+    "name": "星河漫游",
+    "color": "电光蓝与银紫",
+    "glass": "郁金香杯",
+    "ingredients": [
+      {
+        "display": "无酒精基底 30 ml"
+      },
+      {
+        "display": "蝶豆花茶 50 ml"
+      },
+      {
+        "display": "蓝色柑橘糖浆饮料 25 ml"
+      },
+      {
+        "display": "荔枝汁 25 ml"
+      },
+      {
+        "display": "食用珠光粉 少许"
+      },
+      {
+        "display": "食用银箔 少许"
+      },
+      {
+        "display": "冰块 1份"
+      }
+    ],
+    "steps": [
+      "调和基底、茶与果汁",
+      "滤入杯中",
+      "轻拌珠光制造视觉旋流",
+      "银箔微量点缀"
+    ],
+    "flavor": "清甜、柑橘、轻花香",
+    "description": "偏离轨道，也许正是通往星河的路径。",
+    "image": "fixed_drinks/aquarius.jpg",
+    "editable": false,
+    "recipeNote": "原创虚拟游戏创意配方，未经实际试调验证；呈现效果为设计示意。"
+  },
+  {
+    "id": "zodiac-pisces",
+    "category": "星座特调",
+    "tag": "双鱼座",
+    "name": "海的梦",
+    "color": "海蓝与粉紫",
+    "glass": "玛格丽特杯",
+    "ingredients": [
+      {
+        "display": "无酒精基底 25 ml"
+      },
+      {
+        "display": "蝶豆花茶 45 ml"
+      },
+      {
+        "display": "荔枝汁 35 ml"
+      },
+      {
+        "display": "玫瑰糖浆 10 ml"
+      },
+      {
+        "display": "柠檬汁 5 ml"
+      },
+      {
+        "display": "泡沫基底 15 ml"
+      },
+      {
+        "display": "可食用花瓣 2片"
+      },
+      {
+        "display": "冰块 1份"
+      }
+    ],
+    "steps": [
+      "摇匀基底、荔枝与糖浆",
+      "滤入冷杯",
+      "缓慢加入茶液形成蓝紫渐层",
+      "轻铺粉色泡沫并点缀花瓣"
+    ],
+    "flavor": "花香、清甜、柔滑",
+    "description": "让想象像潮水一样，漫过现实。",
+    "image": "fixed_drinks/pisces.jpg",
+    "editable": false,
+    "recipeNote": "原创虚拟游戏创意配方，未经实际试调验证；呈现效果为设计示意。"
+  }
+]
